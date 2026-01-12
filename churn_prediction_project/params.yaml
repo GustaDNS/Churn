@@ -1,0 +1,16 @@
+base:
+  random_state: 42
+  project_name: "churn_prediction"
+
+data:
+  raw_path: "data/raw/telecom_churn.csv"
+  processed_path: "data/processed/churn_cleaned.csv"
+  test_size: 0.2
+
+model:
+  name: "RandomForest"
+  n_estimators: 100
+  model_path: "models/churn_pipeline.pkl"
+  
+reports:
+  metrics_file: "reports/metrics.json"
